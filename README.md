@@ -4,6 +4,10 @@ A platform that runs a hackathon end to end: applications, teams, tracks, submis
 
 **START Warsaw x Poland Tech Week Hackathon 2026, Bending Spoons case** · **2nd place**
 
+<img src="docs/jury-review.png" alt="HackOn jury workspace: project, AI copilot summary and scoring against the criteria" width="100%">
+
+<sub>The jury workspace, running in demo mode.</sub>
+
 ## Problem
 
 Hackathons are still run on forms, spreadsheets and chat groups. Organisers lose time on admin, and the jury has dozens of projects to compare in a few hours.
